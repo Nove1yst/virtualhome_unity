@@ -1,0 +1,130 @@
+*
+!*/
+!.gitkeep
+!/.gitignore
+!/README.md
+!/ASSETS.md
+!/Assets/Editor/CHIP_patch.json
+!/Assets/Editor/CHIP_patch.json.meta
+!/Assets/Editor/MasterSettings.cs
+!/Assets/Editor/MasterSettings.cs.meta
+!/Assets/Editor/MHIP_patch.json
+!/Assets/Editor/MHIP_patch.json.meta
+!/Assets/Editor/Patch.cs
+!/Assets/Editor/Patch.cs.meta
+!/Assets/Resources/Data/action_mapping.txt
+!/Assets/Resources/Data/action_mapping.txt.meta
+!/Assets/Resources/Data/class2rgb.txt
+!/Assets/Resources/Data/class2rgb.txt.meta
+!/Assets/Resources/Data/class_name_equivalence.json
+!/Assets/Resources/Data/class_name_equivalence.json.meta
+!/Assets/Resources/Data/InstanceGroupList.json
+!/Assets/Resources/Data/InstanceGroupList.json.meta
+!/Assets/Resources/Data/object_annotation.json
+!/Assets/Resources/Data/object_annotation.json.meta
+!/Assets/Resources/Data/object_prefabs.json
+!/Assets/Resources/Data/object_prefabs.json.meta
+!/Assets/Resources/Data/PrefabClass.json
+!/Assets/Resources/Data/PrefabClass.json.meta
+!/Assets/Resources/Data/properties_data.json
+!/Assets/Resources/Data/properties_data.json.meta
+!/Assets/Script.cs
+!/Assets/Script.cs.meta
+!/Assets/Story Generator/Animator/Scripts/BlendHandRelativePos.cs
+!/Assets/Story Generator/Animator/Scripts/BlendHandRelativePos.cs.meta
+!/Assets/Story Generator/Animator/Scripts/DisableBoolean.cs
+!/Assets/Story Generator/Animator/Scripts/DisableBoolean.cs.meta
+!/Assets/Story Generator/Animator/Scripts/RandomNextState.cs
+!/Assets/Story Generator/Animator/Scripts/RandomNextState.cs.meta
+!/Assets/Story Generator/Lightbox/Lightbox.cs
+!/Assets/Story Generator/Lightbox/Lightbox.cs.meta
+!/Assets/Story Generator/Scripts/CameraControl.cs
+!/Assets/Story Generator/Scripts/CameraControl.cs.meta
+!/Assets/Story Generator/Scripts/CharacterControl.cs
+!/Assets/Story Generator/Scripts/CharacterControl.cs.meta
+!/Assets/Story Generator/Scripts/ColorEncoding.cs
+!/Assets/Story Generator/Scripts/ColorEncoding.cs.meta
+!/Assets/Story Generator/Scripts/Communication.cs
+!/Assets/Story Generator/Scripts/Communication.cs.meta
+!/Assets/Story Generator/Scripts/DoorUtils.cs
+!/Assets/Story Generator/Scripts/DoorUtils.cs.meta
+!/Assets/Story Generator/Scripts/EnvironmentGraph.cs
+!/Assets/Story Generator/Scripts/EnvironmentGraph.cs.meta
+!/Assets/Story Generator/Scripts/GameObjectUtils.cs
+!/Assets/Story Generator/Scripts/GameObjectUtils.cs.meta
+!/Assets/Story Generator/Scripts/Geometry.cs
+!/Assets/Story Generator/Scripts/Geometry.cs.meta
+!/Assets/Story Generator/Scripts/GraphExpander.cs
+!/Assets/Story Generator/Scripts/GraphExpander.cs.meta
+!/Assets/Story Generator/Scripts/Gravity.cs
+!/Assets/Story Generator/Scripts/Gravity.cs.meta
+!/Assets/Story Generator/Scripts/Helper.cs
+!/Assets/Story Generator/Scripts/Helper.cs.meta
+!/Assets/Story Generator/Scripts/ImageSynthesis.cs
+!/Assets/Story Generator/Scripts/ImageSynthesis.cs.meta
+!/Assets/Story Generator/Scripts/Interfaces.cs
+!/Assets/Story Generator/Scripts/Interfaces.cs.meta
+!/Assets/Story Generator/Scripts/LightingManager.cs
+!/Assets/Story Generator/Scripts/LightingManager.cs.meta
+!/Assets/Story Generator/Scripts/LightingPreset.cs
+!/Assets/Story Generator/Scripts/LightingPreset.cs.meta
+!/Assets/Story Generator/Scripts/LightProbeRuntime.cs
+!/Assets/Story Generator/Scripts/LightProbeRuntime.cs.meta
+!/Assets/Story Generator/Scripts/PrefabLightmapData.cs
+!/Assets/Story Generator/Scripts/PrefabLightmapData.cs.meta
+!/Assets/Story Generator/Scripts/PrefabScripts/AnnotatorUtil.cs
+!/Assets/Story Generator/Scripts/PrefabScripts/AnnotatorUtil.cs.meta
+!/Assets/Story Generator/Scripts/PrefabScripts/DoorHandleGroup.cs
+!/Assets/Story Generator/Scripts/PrefabScripts/DoorHandleGroup.cs.meta
+!/Assets/Story Generator/Scripts/PrefabScripts/DoorStopper.cs
+!/Assets/Story Generator/Scripts/PrefabScripts/DoorStopper.cs.meta
+!/Assets/Story Generator/Scripts/PrefabScripts/FanRotate.cs
+!/Assets/Story Generator/Scripts/PrefabScripts/FanRotate.cs.meta
+!/Assets/Story Generator/Scripts/PrefabScripts/HandInteraction.cs
+!/Assets/Story Generator/Scripts/PrefabScripts/HandInteraction.cs.meta
+!/Assets/Story Generator/Scripts/PrefabScripts/ObjAnnotator.cs
+!/Assets/Story Generator/Scripts/PrefabScripts/ObjAnnotator.cs.meta
+!/Assets/Story Generator/Scripts/PrefabScripts/SpecialBehavior.cs
+!/Assets/Story Generator/Scripts/PrefabScripts/SpecialBehavior.cs.meta
+!/Assets/Story Generator/Scripts/PrintClassColor.cs
+!/Assets/Story Generator/Scripts/PrintClassColor.cs.meta
+!/Assets/Story Generator/Scripts/Properties/Properties_chair.cs
+!/Assets/Story Generator/Scripts/Properties/Properties_chair.cs.meta
+!/Assets/Story Generator/Scripts/Properties/Properties_door.cs
+!/Assets/Story Generator/Scripts/Properties/Properties_door.cs.meta
+!/Assets/Story Generator/Scripts/Properties/Properties_room.cs
+!/Assets/Story Generator/Scripts/Properties/Properties_room.cs.meta
+!/Assets/Story Generator/Scripts/Recorder.cs
+!/Assets/Story Generator/Scripts/Recorder.cs.meta
+!/Assets/Story Generator/Scripts/Rendering/ConvertToVideo.cs
+!/Assets/Story Generator/Scripts/Rendering/ConvertToVideo.cs.meta
+!/Assets/Story Generator/Scripts/Rendering/MasterRenderer.cs
+!/Assets/Story Generator/Scripts/Rendering/MasterRenderer.cs.meta
+!/Assets/Story Generator/Scripts/Rendering/RenderSettings.cs
+!/Assets/Story Generator/Scripts/Rendering/RenderSettings.cs.meta
+!/Assets/Story Generator/Scripts/SceneState/State_char.cs
+!/Assets/Story Generator/Scripts/SceneState/State_char.cs.meta
+!/Assets/Story Generator/Scripts/SceneState/State_object.cs
+!/Assets/Story Generator/Scripts/SceneState/State_object.cs.meta
+!/Assets/Story Generator/Scripts/SceneState/State_utilities.cs
+!/Assets/Story Generator/Scripts/SceneState/State_utilities.cs.meta
+!/Assets/Story Generator/Scripts/ScriptExecution.cs
+!/Assets/Story Generator/Scripts/ScriptExecution.cs.meta
+!/Assets/Story Generator/Scripts/ScriptUtils.cs
+!/Assets/Story Generator/Scripts/ScriptUtils.cs.meta
+!/Assets/Story Generator/Scripts/Tags.cs
+!/Assets/Story Generator/Scripts/Tags.cs.meta
+!/Assets/Story Generator/Scripts/TestDriver.cs
+!/Assets/Story Generator/Scripts/TestDriver.cs.meta
+!/LICENSE
+!/Packages/manifest.json
+!/Packages/packages-lock.json
+!/ProjectSettings/EditorBuildSettings.asset
+!/ProjectSettings/NavMeshAreas.asset
+!/ProjectSettings/ProjectVersion.txt
+!/ProjectSettings/QualitySettings.asset
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/Output/
